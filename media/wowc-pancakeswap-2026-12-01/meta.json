@@ -1,0 +1,6 @@
+{
+  "image": {
+    "caption": "Wrapped OduwaCoin (wOWC) is now live on PancakeSwap\n\nwOWC is OduwaCoin on BNB Smart Chain, pegged 1:1 to OWC. Only 1,000,000 wOWC will ever exist, backed by locked OWC.\n\nPair: wOWC / USDT\nContract: 0x54f8fd128fb8412d6cb2d02f3511aca0081e53ff\n\nSwap on PancakeSwap: pancakeswap.finance/swap?chain=bsc&outputCurrency=0x54f8fd128fb8412d6cb2d02f3511aca0081e53ff\n\nAlways check the contract address before you buy. More info: oduwacoin.io\n\n#OduwaCoin #wOWC #PancakeSwap #BNBChain #Crypto",
+    "theme": "wowc-pancakeswap"
+  }
+}
