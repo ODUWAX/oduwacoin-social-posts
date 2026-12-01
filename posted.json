@@ -453,5 +453,21 @@
       "permalink": "https://x.com/Oduwacoin/status/2125772942961148209",
       "theme": "price"
     }
+  },
+  "wowc-pancakeswap-2026-12-01": {
+    "image": {
+      "media_id": "18106187219536162",
+      "permalink": "https://www.instagram.com/p/DgaMUqSjWYq/",
+      "timestamp": "2026-12-01T14:27:20+0000",
+      "theme": "wowc-pancakeswap",
+      "url": "https://oduwax.github.io/oduwacoin-social-posts/media/wowc-pancakeswap-2026-12-01/image.jpg",
+      "content_type": "image/jpeg"
+    },
+    "fb_image": {
+      "id": "154546045188430_1718968410242488",
+      "permalink": "https://www.facebook.com/1697130789092917/posts/1718968410242488",
+      "theme": "wowc-pancakeswap",
+      "url": "https://oduwax.github.io/oduwacoin-social-posts/media/wowc-pancakeswap-2026-12-01/image.jpg"
+    }
   }
 }
