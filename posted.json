@@ -469,5 +469,26 @@
       "theme": "wowc-pancakeswap",
       "url": "https://oduwax.github.io/oduwacoin-social-posts/media/wowc-pancakeswap-2026-12-01/image.jpg"
     }
+  },
+  "2026-12-14": {
+    "image": {
+      "media_id": "17916472923577522",
+      "permalink": "https://www.instagram.com/p/Dg7XcOGFxex/",
+      "timestamp": "2026-12-14T11:39:26+0000",
+      "theme": "staking",
+      "url": "https://oduwax.github.io/oduwacoin-social-posts/media/2026-12-14/image.jpg",
+      "content_type": "image/jpeg"
+    },
+    "fb_image": {
+      "id": "154546045188430_1734332955372700",
+      "permalink": "https://www.facebook.com/1697130789092917/posts/1734332955372700",
+      "theme": "staking",
+      "url": "https://oduwax.github.io/oduwacoin-social-posts/media/2026-12-14/image.jpg"
+    },
+    "x_image": {
+      "id": "2132440366720618710",
+      "permalink": "https://x.com/Oduwacoin/status/2132440366720618710",
+      "theme": "staking"
+    }
   }
 }
