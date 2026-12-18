@@ -532,5 +532,21 @@
       "theme": "staking",
       "url": "https://oduwax.github.io/oduwacoin-social-posts/media/2026-12-16/reel.mp4"
     }
+  },
+  "2026-12-18": {
+    "image": {
+      "media_id": "18149685307591215",
+      "permalink": "https://www.instagram.com/p/DhGQLgZD1MF/",
+      "timestamp": "2026-12-18T17:07:37+0000",
+      "theme": "staking",
+      "url": "https://oduwax.github.io/oduwacoin-social-posts/media/2026-12-18/image.jpg",
+      "content_type": "image/jpeg"
+    },
+    "fb_image": {
+      "id": "154546045188430_1739333368205992",
+      "permalink": "https://www.facebook.com/1697130789092917/posts/1739333368205992",
+      "theme": "staking",
+      "url": "https://oduwax.github.io/oduwacoin-social-posts/media/2026-12-18/image.jpg"
+    }
   }
 }
