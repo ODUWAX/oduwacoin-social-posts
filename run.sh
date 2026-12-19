@@ -19,6 +19,7 @@ if [ ! -f "media/$DATE/meta.json" ] || [ ! -f "media/$DATE/reel.mp4" ]; then
   git push -q
 fi
 timeout 1800 ${PUBLISH_WRAPPER:-} python3 publish.py --date "$DATE" --only "$KIND" --platforms "${PLATFORMS:-instagram,facebook}" || STATUS=$?
+if [ -f X_PAUSED ]; then echo "X posting is paused (X_PAUSED file present)."; POST_TO_X=0; fi
 if [ "${POST_TO_X:-1}" = "1" ]; then
   timeout 900 python3 x_post.py --date "$DATE" --only "$KIND" || STATUS=$?
 fi
