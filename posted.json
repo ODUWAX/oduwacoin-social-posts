@@ -547,6 +547,20 @@
       "permalink": "https://www.facebook.com/1697130789092917/posts/1739333368205992",
       "theme": "staking",
       "url": "https://oduwax.github.io/oduwacoin-social-posts/media/2026-12-18/image.jpg"
+    },
+    "reel": {
+      "media_id": "18114079298248703",
+      "permalink": "https://www.instagram.com/reel/DhHNkxIBdnm/",
+      "timestamp": "2026-12-19T02:04:33+0000",
+      "theme": "education",
+      "url": "https://oduwax.github.io/oduwacoin-social-posts/media/2026-12-18/reel.mp4",
+      "content_type": "video/mp4"
+    },
+    "fb_reel": {
+      "id": "2375701703281079",
+      "permalink": "https://www.facebook.com/reel/2375701703281079/",
+      "theme": "education",
+      "url": "https://oduwax.github.io/oduwacoin-social-posts/media/2026-12-18/reel.mp4"
     }
   }
 }
