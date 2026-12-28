@@ -610,5 +610,21 @@
       "theme": "education",
       "url": "https://oduwax.github.io/oduwacoin-social-posts/media/2026-12-24/image.jpg"
     }
+  },
+  "2026-12-28": {
+    "image": {
+      "media_id": "18088343366718182",
+      "permalink": "https://www.instagram.com/p/DhgADRvFtW5/",
+      "timestamp": "2026-12-28T17:06:56+0000",
+      "theme": "education",
+      "url": "https://oduwax.github.io/oduwacoin-social-posts/media/2026-12-28/image.jpg",
+      "content_type": "image/jpeg"
+    },
+    "fb_image": {
+      "id": "154546045188430_1750942540378408",
+      "permalink": "https://www.facebook.com/1697130789092917/posts/1750942540378408",
+      "theme": "education",
+      "url": "https://oduwax.github.io/oduwacoin-social-posts/media/2026-12-28/image.jpg"
+    }
   }
 }
